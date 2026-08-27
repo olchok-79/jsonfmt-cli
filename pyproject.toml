@@ -1,0 +1,10 @@
+[project]
+name = "jsonfmt-cli"
+version = "0.1.0"
+description = "Pretty-print and sort JSON files in place with a SQLite backup ledger."
+authors = [{ name = "Filip Kowalski" }]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+jsonfmt = "jsonfmt:main"
